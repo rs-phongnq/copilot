@@ -21,6 +21,3 @@ function factorial(n) {
     
     return result;
 }
-
-// Example usage:
-console.log(factorial(5)); // Output: 120
